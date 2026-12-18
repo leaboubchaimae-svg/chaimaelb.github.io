@@ -8126,24 +8126,28 @@ textarea.form-control-lg {
 .bg-primary {
   --bs-bg-opacity: 1;
   background-color: rgba(var(--bs-primary-rgb), var(--bs-bg-opacity)) !important;
-  background-image:url(Spiral\ Galaxy\ Loop\ GIF\ by\ xponentialdesign.gif);
+  background-image:url(885542.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  min-height: 90vh;
-  box-shadow: 0 0 30px 30px black inset;
+  min-height: 85vh;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+  
 }
 .bg-about {
   --bs-bg-opacity: 1;
   background-color: rgb(0, 131, 132)!important;
-  background-image:url(879106.png);
+  background-image:url(space.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   min-height: 80vh;
-  box-shadow: 0 0 30px 30px black inset;
-  filter: grayscale(60%);
+  padding: 10^x;
+  filter: overlay(blue)
+
 }
+
 
 .bg-secondary {
   --bs-bg-opacity: 1;
@@ -10955,11 +10959,11 @@ html {FFA82E
   }
   #mainNav .navbar-nav > li.nav-item > a.nav-link.active {
     color: #fff;
-    background: #54A9FF;
+    background: #7DB6FF;
   }
   #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active, #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus, #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
     color: #fff;
-    background: #DE3923;
+    background: #F52F85;
   }
   #mainNav.navbar-shrink {
     padding-top: 0.5rem;
@@ -10999,7 +11003,7 @@ html {FFA82E
   font-size: 1.25rem;
 }
 .masthead .masthead-avatar {
-  width: 15rem;
+  width: 20rem;
 }
 
 @media (min-width: 992px) {
@@ -11010,12 +11014,12 @@ html {FFA82E
   .masthead .masthead-heading {
     font-size: 4rem;
     line-height: 3.5rem;
-    text-shadow: -1px -1px 0 #3F91EB, 1px -1px 0 #3F91EB, -1px 1px 0 #3F91EB, 3px 3px 0 #3F91EB;
+    text-shadow: -1px -1px 0 #599FFF, 1px -1px 0 #599FFF, -1px 1px 0 #599FFF, 3px 3px 0 #599FFF;
    
   }
   .masthead .masthead-subheading {
     font-size: 1.5rem;
-    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 3px 3px 0 #000;
+    text-shadow: -1px -1px 0 #2B74D6, 1px -1px 0 #2B74D6, -1px 1px 0 #2B74D6, 1px 1px 0 #2B74D6;
    
   }
 }
