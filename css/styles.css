@@ -8136,12 +8136,13 @@ textarea.form-control-lg {
 .bg-about {
   --bs-bg-opacity: 1;
   background-color: rgb(0, 131, 132)!important;
-  background-image:url(persona3.jpg);
+  background-image:url(879106.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   min-height: 80vh;
   box-shadow: 0 0 30px 30px black inset;
+  filter: grayscale(60%);
 }
 
 .bg-secondary {
@@ -10922,7 +10923,7 @@ html {FFA82E
   color: #fff;
 }
 #mainNav .navbar-nav li.nav-item a.nav-link:hover {
-  color: #42C3D0;
+  color: #9ECDFF;
 }
 #mainNav .navbar-nav li.nav-item a.nav-link:active, #mainNav .navbar-nav li.nav-item a.nav-link:focus {
   color: #fff;
@@ -10954,7 +10955,7 @@ html {FFA82E
   }
   #mainNav .navbar-nav > li.nav-item > a.nav-link.active {
     color: #fff;
-    background: #00C3FF;
+    background: #54A9FF;
   }
   #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active, #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus, #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
     color: #fff;
@@ -11009,7 +11010,7 @@ html {FFA82E
   .masthead .masthead-heading {
     font-size: 4rem;
     line-height: 3.5rem;
-    text-shadow: -1px -1px 0 #00C3FF, 1px -1px 0 #00C3FF, -1px 1px 0 #00C3FF, 3px 3px 0 #00C3FF;
+    text-shadow: -1px -1px 0 #3F91EB, 1px -1px 0 #3F91EB, -1px 1px 0 #3F91EB, 3px 3px 0 #3F91EB;
    
   }
   .masthead .masthead-subheading {
@@ -11032,7 +11033,7 @@ html {FFA82E
   left: 0;
   transition: all 0.2s ease-in-out;
   opacity: 0;
-  background-color: rgba(26, 188, 156, 0.9);
+  background-color: #D11313;
 }
 .portfolio .portfolio-item .portfolio-item-caption:hover {
   opacity: 1;
@@ -11060,10 +11061,10 @@ html {FFA82E
 .footer {
   padding-top: 5rem;
   padding-bottom: 5rem;
-  background-color: #2c3e50;
+  background-color: #000;
   color: #fff;
 }
 
 .copyright {
-  background-color: #1a252f;
+  background-color: #000;
 }
